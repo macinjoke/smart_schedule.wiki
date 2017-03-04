@@ -1,2 +1,1 @@
-- [データベース上のUser情報を取ってくるスクリプト](https://github.com/tonkatu05/smart_schedule/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E4%B8%8A%E3%81%AEUser%E6%83%85%E5%A0%B1%E3%82%92%E5%8F%96%E3%81%A3%E3%81%A6%E3%81%8F%E3%82%8B%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88)
-- [heroku上のDBをdumpしてローカルに反映する手順] (https://github.com/tonkatu05/smart_schedule/wiki/heroku%E4%B8%8A%E3%81%AEDB%E3%82%92dump%E3%81%97%E3%81%A6%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%81%AB%E5%8F%8D%E6%98%A0%E3%81%99%E3%82%8B%E6%89%8B%E9%A0%86)
+右サイドバーに各項目あり
